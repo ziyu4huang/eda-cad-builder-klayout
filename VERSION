@@ -1,0 +1,4 @@
+# KLayout(pip wheel 發行版)= Python API 模組;無 klayout 命令列執行檔
+klayout_version=0.30.14
+python_tag=cp312
+pypi=https://pypi.org/project/klayout/0.30.14/
