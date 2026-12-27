@@ -41,3 +41,6 @@ python3 -c 'import klayout.db as db; print(db.__version__ if hasattr(db, "__vers
 
 KLayout © KLayout.de Matthias Kötter,GPL-3.0-or-later。wheel 內含授權聲明
 (`klayout-<ver>.dist-info/licenses`)。
+
+全文([GPL-3.0](LICENSE))取自 wheel 內的 `klayout-0.30.14.dist-info/licenses/LICENSE`(逐字);本 repo 的
+`install.sh` 與說明以 GPL-3.0-or-later 一併授權。
